@@ -1,0 +1,6 @@
+# 自己收集的分流规则
+# 格式：Clash classical / payload
+
+payload:
+  - DOMAIN,m.lbkrs.com # 入金
+  - DOMAIN,api.lbctrl.com # 交易
