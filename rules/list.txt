@@ -1,0 +1,3 @@
+# 分流规则列表
+DOMAIN,m.lbkrs.com # 入金
+DOMAIN,api.lbctrl.com # 交易
