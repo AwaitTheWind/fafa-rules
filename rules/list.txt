@@ -1,7 +1,5 @@
 # 分流规则列表
 DOMAIN,geotest.lbkrs.com # 地区检测
-DOMAIN,api-gl.lbkrs.com # 海外 API
-DOMAIN,ws-gl.lbkrs.com # 海外行情推送
-DOMAIN,m-gl.lbkrs.com # 海外页面
+DOMAIN-WILDCARD,*-gl.lbkrs.com # 海外接口（api-gl / ws-gl / m-gl 等）
 DOMAIN,m.lbkrs.com # 入金
 DOMAIN,api.lbctrl.com # 交易

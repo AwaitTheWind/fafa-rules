@@ -11,8 +11,6 @@
 | 域名 | 备注 |
 |------|------|
 | geotest.lbkrs.com | 地区检测 |
-| api-gl.lbkrs.com | 海外 API |
-| ws-gl.lbkrs.com | 海外行情推送 |
-| m-gl.lbkrs.com | 海外页面 |
+| *-gl.lbkrs.com | 海外接口（api-gl / ws-gl / m-gl 等），通配 |
 | m.lbkrs.com | 入金 |
 | api.lbctrl.com | 交易 |
