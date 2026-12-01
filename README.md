@@ -10,5 +10,6 @@
 
 | 域名 | 备注 |
 |------|------|
+| geotest.lbkrs.com | — |
 | m.lbkrs.com | 入金 |
 | api.lbctrl.com | 交易 |
