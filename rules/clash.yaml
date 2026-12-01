@@ -2,5 +2,6 @@
 # 格式：Clash classical / payload
 
 payload:
-  - DOMAIN-SUFFIX,lbctrl.com
-  - DOMAIN-SUFFIX,lbkrs.com
+  - DOMAIN,m.lbkrs.com # 入金
+  - DOMAIN,api.lbctrl.com # 交易
+  - DOMAIN,geotest.lbkrs.com
