@@ -10,6 +10,8 @@
 
 | 域名 | 备注 |
 |------|------|
-| geotest.lbkrs.com | — |
+| geotest.lbkrs.com | 地区检测 |
+| api-gl.lbkrs.com | 海外 API |
+| ping.lbkrs.com | 测速 |
 | m.lbkrs.com | 入金 |
 | api.lbctrl.com | 交易 |

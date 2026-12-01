@@ -1,4 +1,6 @@
 # 分流规则列表
-DOMAIN,geotest.lbkrs.com
+DOMAIN,geotest.lbkrs.com # 地区检测
+DOMAIN,api-gl.lbkrs.com # 海外 API
+DOMAIN,ping.lbkrs.com # 测速
 DOMAIN,m.lbkrs.com # 入金
 DOMAIN,api.lbctrl.com # 交易
