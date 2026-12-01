@@ -12,6 +12,7 @@
 |------|------|
 | geotest.lbkrs.com | 地区检测 |
 | api-gl.lbkrs.com | 海外 API |
-| ping.lbkrs.com | 测速 |
+| ws-gl.lbkrs.com | 海外行情推送 |
+| m-gl.lbkrs.com | 海外页面 |
 | m.lbkrs.com | 入金 |
 | api.lbctrl.com | 交易 |
