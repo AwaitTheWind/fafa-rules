@@ -1,5 +1,5 @@
 # 分流规则列表
-DOMAIN,api.lbctrl.com # 交易 | PC、iOS、Android必备
-DOMAIN,m.lbkrs.com # 入金 | PC、iOS、Android必备
 DOMAIN,geotest.lbkrs.com # 地区检测 | PC、iOS、Android必备
-DOMAIN-WILDCARD,*-gl.lbkrs.com # 海外接口 | Android必备
+DOMAIN-WILDCARD,*-gl.lbkrs.com # 海外接口（api-gl / ws-gl / m-gl 等） | Android必备
+DOMAIN,m.lbkrs.com # 入金 | PC、iOS、Android必备
+DOMAIN,api.lbctrl.com # 交易 | PC、iOS、Android必备
