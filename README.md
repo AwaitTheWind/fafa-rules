@@ -10,7 +10,7 @@
 
 | 域名 | 备注 |
 |------|------|
-| geotest.lbkrs.com | 地区检测 |
-| *-gl.lbkrs.com | 海外接口（api-gl / ws-gl / m-gl 等），通配 |
-| m.lbkrs.com | 入金 |
-| api.lbctrl.com | 交易 |
+| api.lbctrl.com | PC、iOS、Android必备 |
+| m.lbkrs.com | PC、iOS、Android必备 |
+| geotest.lbkrs.com | PC、iOS、Android必备 |
+| *-gl.lbkrs.com | Android必备（通配） |
