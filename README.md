@@ -1,5 +1,5 @@
 # fafa-rules
-自己收集的分流规则（Proxy / Clash / Surge rules）
+熊猫证券相关分流规则（入金 / 交易）
 
 ## 目录结构
 
