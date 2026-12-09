@@ -8,9 +8,9 @@
 
 ## 当前规则
 
-| 域名 | 备注 |
-|------|------|
-| geotest.lbkrs.com | 地区检测 | PC、iOS、Android必备 |
-| *-gl.lbkrs.com | 海外接口（api-gl / ws-gl / m-gl 等） | Android必备（通配） |
-| m.lbkrs.com | 入金 | PC、iOS、Android必备 |
-| api.lbctrl.com | 交易 | PC、iOS、Android必备 |
+| 域名 | 备注 | PC | iOS | Android |
+|------|------|:--:|:---:|:-------:|
+| m.lbkrs.com | 入金 | ✅ | ✅ | ✅ |
+| api.lbctrl.com | 交易 | ✅ | ✅ | ✅ |
+| geotest.lbkrs.com | 交易-地区检测 |  | ✅ | ✅ |
+| *-gl.lbkrs.com | 交易-海外接口（通配） |  |  | ✅ |
